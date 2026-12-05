@@ -12,6 +12,14 @@ Official signed binary releases for **Nakata** (local-first AI coding CLI & nati
 
 ### Quick Install (macOS Apple Silicon)
 
+**Option 1: Homebrew Cask**
+```bash
+brew tap nakata-app/tap
+brew trust nakata-app/tap   # required once on Homebrew 7+ for third-party taps
+brew install --cask nakata
+```
+
+**Option 2: Direct DMG Download**
 1. Download [`Nakata_0.1.34_aarch64.dmg`](https://github.com/nakata-app/nakata-releases/releases/latest/download/Nakata_0.1.34_aarch64.dmg).
 2. Optional integrity & Gatekeeper verification:
    ```bash
