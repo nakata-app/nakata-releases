@@ -2,7 +2,7 @@
 
 Official signed binary releases for **Nakata** (local-first AI coding CLI & native Tauri desktop studio).
 
-> **Closed-Source Binaries, Open Verification:** Nakata's CLI and Desktop applications are proprietary closed-source software distributed under a **Free Forever single-agent BYOK** model (bring your own OpenAI, Anthropic, DeepSeek, or local Ollama key; zero account required; zero cloud VM hosting). This repository contains **release metadata and binaries only** (zero source code). For our open, auditable Harbor 0.27.0 / Terminal-Bench 2.1 benchmark harness and validators, see [`nakata-app/nakata-bench`](https://github.com/nakata-app/nakata-bench).
+> **Open Source (Apache-2.0):** Nakata's source code is published under the Apache-2.0 license at [`nakata-app/nakata`](https://github.com/nakata-app/nakata) (with Wire peer messaging at [`nakata-app/wire`](https://github.com/nakata-app/wire)). This repository hosts **official Developer ID signed and Apple-notarized prebuilt binary releases and SHA-256 verification metadata** (free forever with your own OpenAI, Anthropic, DeepSeek, OpenRouter key or local Ollama; zero account required). For our open, auditable Harbor 0.27.0 / Terminal-Bench 2.1 benchmark harness and validators, see [`nakata-app/nakata-bench`](https://github.com/nakata-app/nakata-bench).
 
 ## Latest Release: `v0.1.34` (macOS Apple Silicon)
 
@@ -32,4 +32,4 @@ brew install --cask nakata
 
 ## License
 
-All released binaries are proprietary closed-source software. Redistribution without authorization is prohibited. Free Forever single-agent BYOK usage is permitted for local development; optional offline Ed25519 Pro licenses unlock multi-agent orchestration and desktop automation capabilities.
+Nakata is licensed under the [Apache License 2.0](https://github.com/nakata-app/nakata/blob/main/LICENSE). Prebuilt macOS releases hosted here are Developer ID signed and Apple notarized for direct Gatekeeper verification.
